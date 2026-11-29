@@ -1,7 +1,10 @@
 name: Validate Speedrun Presets
-on: 
-  - push
-  - pull_request
+on:
+  push:
+    paths:
+      - '.github/scripts/validate.py'
+      - 'presets/**'
+  pull_request:
 jobs:
   validate:
     runs-on: ubuntu-latest

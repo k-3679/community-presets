@@ -1,3 +1,3 @@
-# Zrunner-kit community presets
+# Community presets
 
-Preconfigured armor and buff presets for MHF-ZZ speedrun quests, one file per weapon type. The presets are served from this repo and loaded by zrunner-kit on startup. 
+Preconfigured gear and buff presets for MHF-ZZ speedrun quests. The presets are served from this repo and loaded by zrunner-kit on startup for every weapon type. 
