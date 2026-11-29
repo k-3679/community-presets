@@ -1,10 +1,10 @@
 {
   "format": 3,
-  "version": 3,
+  "version": 4,
   "updated": "2026-11-29",
-  "sha256": "b575aa8c7a091fb3fb1e95e97016c82c6f8b41319e6f3d60c1e2cace4149c898",
+  "sha256": "f92e325a5a0b9f66314c8807cd03b2d3140f9f99c5f19fbe57a78575f723e9d7",
   "weapon_type": "Light Bowgun",
-  "source": "user's list (2026-11-29)",
+  "source": "https://docs.google.com/spreadsheets/d/1MWHslkueiQUzXlx-vGSHq-TIArJCVdVRi72kbgb_YYI/edit?usp=sharing",
   "sigils": {
     "LBG Up + T.Change + Atk": [
       {
