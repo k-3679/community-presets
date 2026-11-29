@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "files": [
+    {
+      "name": "bow.json",
+      "version": 1
+    },
+    {
+      "name": "ds.json",
+      "version": 1
+    },
+    {
+      "name": "gl.json",
+      "version": 1
+    },
+    {
+      "name": "gs.json",
+      "version": 5
+    },
+    {
+      "name": "hammer.json",
+      "version": 6
+    },
+    {
+      "name": "lance.json",
+      "version": 4
+    },
+    {
+      "name": "lbg.json",
+      "version": 3
+    },
+    {
+      "name": "ls.json",
+      "version": 3
+    },
+    {
+      "name": "ms.json",
+      "version": 2
+    },
+    {
+      "name": "saf.json",
+      "version": 3
+    },
+    {
+      "name": "sns.json",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,2657 @@
+{
+  "format": 3,
+  "version": 3,
+  "updated": "2026-11-22",
+  "sha256": "7e2da45b064cf521a519686729cec33a11e2f9d852034fd96fcb5fbf80a2fecd",
+  "weapon_type": "Long Sword",
+  "source": "https://docs.google.com/document/d/1dcpWGKwxzpGHoji_WiSovm7l447UUQns4iuVcKXFdXQ/edit?tab=t.e5wk1ridwa42",
+  "sigils": {
+    "LS Up + Atk": [
+      {
+        "name": "LS Up",
+        "id": 106,
+        "points": 15
+      },
+      {
+        "name": "Attack",
+        "id": 1,
+        "points": 15
+      },
+      {
+        "name": "Attack",
+        "id": 1,
+        "points": 15
+      }
+    ],
+    "LS Up + Elem": [
+      {
+        "name": "LS Up",
+        "id": 106,
+        "points": 15
+      },
+      {
+        "name": "Elemental",
+        "id": 2,
+        "points": 12
+      },
+      {
+        "name": "Elemental",
+        "id": 2,
+        "points": 12
+      }
+    ],
+    "All Atk": [
+      {
+        "name": "Attack",
+        "id": 1,
+        "points": 15
+      },
+      {
+        "name": "Attack",
+        "id": 1,
+        "points": 15
+      },
+      {
+        "name": "Attack",
+        "id": 1,
+        "points": 15
+      }
+    ],
+    "All Elem": [
+      {
+        "name": "Elemental",
+        "id": 2,
+        "points": 15
+      },
+      {
+        "name": "Elemental",
+        "id": 2,
+        "points": 15
+      },
+      {
+        "name": "Elemental",
+        "id": 2,
+        "points": 15
+      }
+    ],
+    "Z Atk": [
+      {
+        "name": "Wait Time",
+        "id": 113,
+        "points": 17
+      },
+      {
+        "name": "Duration",
+        "id": 114,
+        "points": 12
+      },
+      {
+        "name": "Attack",
+        "id": 122,
+        "points": 15
+      }
+    ],
+    "Z Elem": [
+      {
+        "name": "Wait Time",
+        "id": 113,
+        "points": 17
+      },
+      {
+        "name": "Duration",
+        "id": 114,
+        "points": 12
+      },
+      {
+        "name": "Element",
+        "id": 123,
+        "points": 15
+      }
+    ],
+    "Upswing": [
+      {
+        "name": "Attack",
+        "id": 1,
+        "points": 12
+      },
+      {
+        "name": "T.Boost (LS)",
+        "id": 58,
+        "points": 2
+      },
+      {
+        "name": "Attack",
+        "id": 1,
+        "points": 12
+      }
+    ]
+  },
+  "armor_sets": {
+    "CS_LS_THIRSTY_PARIA": {
+      "weapon": {
+        "name": "Repel Flameslash \"Shine\"",
+        "id": 16612
+      },
+      "sigils": [
+        "Z Elem",
+        "LS Up + Elem",
+        "All Elem"
+      ],
+      "weapon_decorations": [],
+      "pieces": {
+        "head": {
+          "male": {
+            "name": "Kamara ZP Helm",
+            "id": 12359
+          },
+          "female": {
+            "name": "Kamara ZP Helm",
+            "id": 12359
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ Blue",
+              "id": 13655
+            }
+          ]
+        },
+        "chest": {
+          "male": {
+            "name": "Alicia ZP Suit",
+            "id": 12552
+          },
+          "female": {
+            "name": "Alicia ZP Suit",
+            "id": 12552
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Raviente BM GX4",
+              "id": 12727
+            },
+            {
+              "name": "Demonclad BM GX4",
+              "id": 13996
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            }
+          ]
+        },
+        "arms": {
+          "male": {
+            "name": "Colour Axe ZP Arms",
+            "id": 11239
+          },
+          "female": {
+            "name": "Colour Axe ZP Arms",
+            "id": 11239
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            },
+            {
+              "name": "Berserk Ravi BM GX5",
+              "id": 12748
+            }
+          ]
+        },
+        "waist": {
+          "male": {
+            "name": "Miriam ZP Coil",
+            "id": 12735
+          },
+          "female": {
+            "name": "Miriam ZP Coil",
+            "id": 12735
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Bita BM GX5",
+              "id": 15833
+            },
+            {
+              "name": "Bita GN GX2",
+              "id": 15835
+            },
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            }
+          ]
+        },
+        "legs": {
+          "male": {
+            "name": "Alisha ZP Feet",
+            "id": 13406
+          },
+          "female": {
+            "name": "Alisha ZP Feet",
+            "id": 13406
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            },
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            },
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            }
+          ]
+        }
+      },
+      "cuffs": [
+        {
+          "name": "S. Assault Up PZ4",
+          "id": 15639
+        },
+        {
+          "name": "LS・Strong Attack",
+          "id": 16192
+        }
+      ]
+    },
+    "CS_LS_SHIFTING_MIRU": {
+      "weapon": {
+        "name": "Apophis Katana \"Glory\"",
+        "id": 16527
+      },
+      "sigils": [
+        "Z Atk",
+        "LS Up + Atk",
+        "All Atk"
+      ],
+      "weapon_decorations": [],
+      "pieces": {
+        "head": {
+          "male": {
+            "name": "Kamara ZP Helm",
+            "id": 12359
+          },
+          "female": {
+            "name": "Kamara ZP Helm",
+            "id": 12359
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ Blue",
+              "id": 13655
+            }
+          ]
+        },
+        "chest": {
+          "male": {
+            "name": "Alicia ZP Suit",
+            "id": 12552
+          },
+          "female": {
+            "name": "Alicia ZP Suit",
+            "id": 12552
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Raviente BM GX4",
+              "id": 12727
+            },
+            {
+              "name": "Demonclad BM GX4",
+              "id": 13996
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            }
+          ]
+        },
+        "arms": {
+          "male": {
+            "name": "Colour Axe ZP Arms",
+            "id": 11239
+          },
+          "female": {
+            "name": "Colour Axe ZP Arms",
+            "id": 11239
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            },
+            {
+              "name": "Berserk Ravi BM GX5",
+              "id": 12748
+            }
+          ]
+        },
+        "waist": {
+          "male": {
+            "name": "Miriam ZP Coil",
+            "id": 12735
+          },
+          "female": {
+            "name": "Miriam ZP Coil",
+            "id": 12735
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Bita BM GX5",
+              "id": 15833
+            },
+            {
+              "name": "Bita GN GX2",
+              "id": 15835
+            },
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            }
+          ]
+        },
+        "legs": {
+          "male": {
+            "name": "Alisha ZP Feet",
+            "id": 13406
+          },
+          "female": {
+            "name": "Alisha ZP Feet",
+            "id": 13406
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            },
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            },
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            }
+          ]
+        }
+      },
+      "cuffs": [
+        {
+          "name": "S. Assault Up PZ4",
+          "id": 15639
+        },
+        {
+          "name": "LS・Strong Attack",
+          "id": 16192
+        }
+      ]
+    },
+    "CS_LS_MUSOU_BOGA": {
+      "weapon": {
+        "name": "Naga Frostslicer \"Shine\"",
+        "id": 16566
+      },
+      "sigils": [
+        "Z Elem",
+        "LS Up + Elem",
+        "All Elem"
+      ],
+      "weapon_decorations": [],
+      "pieces": {
+        "head": {
+          "male": {
+            "name": "Anbu ZP Head",
+            "id": 14368
+          },
+          "female": {
+            "name": "Anbu ZP Head",
+            "id": 14368
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "LS True・ White",
+              "id": 13652
+            },
+            {
+              "name": "LS True・ White",
+              "id": 13652
+            },
+            {
+              "name": "LS True・ White",
+              "id": 13652
+            }
+          ]
+        },
+        "chest": {
+          "male": {
+            "name": "Gems ZP Suit",
+            "id": 13340
+          },
+          "female": {
+            "name": "Gems ZP Suit",
+            "id": 13340
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Wht Fatalis GN GX5",
+              "id": 14463
+            },
+            {
+              "name": "Reiresu BM GX2",
+              "id": 13219
+            },
+            {
+              "name": "Zindol BM GX4",
+              "id": 15246
+            }
+          ]
+        },
+        "arms": {
+          "male": {
+            "name": "Lenigan ZP Arms",
+            "id": 12493
+          },
+          "female": {
+            "name": "Lenigan ZP Arms",
+            "id": 12493
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Violent Ravi BM GX3",
+              "id": 12736
+            },
+            {
+              "name": "Raviente GN GX2",
+              "id": 12730
+            },
+            {
+              "name": "Raviente BM GX4",
+              "id": 12727
+            }
+          ]
+        },
+        "waist": {
+          "male": {
+            "name": "Song Horn ZP Coil",
+            "id": 11434
+          },
+          "female": {
+            "name": "Song Horn ZP Coil",
+            "id": 11434
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Kinioru BM GX5",
+              "id": 9978
+            },
+            {
+              "name": "Bita GN GX2",
+              "id": 15835
+            },
+            {
+              "name": "Bita GN GX2",
+              "id": 15835
+            }
+          ]
+        },
+        "legs": {
+          "male": {
+            "name": "Alisys ZP Feet",
+            "id": 13027
+          },
+          "female": {
+            "name": "Alisys ZP Feet",
+            "id": 13027
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Extreme Ravi GN GX2",
+              "id": 15076
+            },
+            {
+              "name": "Extreme Ravi GN GX2",
+              "id": 15076
+            },
+            {
+              "name": "Zindol BM GX5",
+              "id": 15247
+            }
+          ]
+        }
+      },
+      "cuffs": [
+        {
+          "name": "LS・Obscurity",
+          "id": 16195
+        },
+        {
+          "name": "Ceaseless Up PZ2",
+          "id": 15920
+        }
+      ]
+    },
+    "CS_LS_UPPER_UNKNOWN": {
+      "weapon": {
+        "name": "Apophis Katana \"Glory\"",
+        "id": 16527
+      },
+      "sigils": [
+        "Z Atk",
+        "LS Up + Atk",
+        "All Atk"
+      ],
+      "weapon_decorations": [],
+      "pieces": {
+        "head": {
+          "male": {
+            "name": "Anbu ZP Head",
+            "id": 14368
+          },
+          "female": {
+            "name": "Anbu ZP Head",
+            "id": 14368
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ White",
+              "id": 13652
+            }
+          ]
+        },
+        "chest": {
+          "male": {
+            "name": "Twelve Paladins' Armor ZP・Body",
+            "id": 11919
+          },
+          "female": {
+            "name": "Rebellion Armour ZP・Body",
+            "id": 11961
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Extreme Ravi BM GX4",
+              "id": 15073
+            },
+            {
+              "name": "Extreme Ravi BM GX4",
+              "id": 15073
+            },
+            {
+              "name": "Extreme Ravi BM GX4",
+              "id": 15073
+            }
+          ]
+        },
+        "arms": {
+          "male": {
+            "name": "Alisys ZP Arms",
+            "id": 13003
+          },
+          "female": {
+            "name": "Alisys ZP Arms",
+            "id": 13003
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Pashio BM GX1",
+              "id": 14148
+            },
+            {
+              "name": "Pashio BM GX1",
+              "id": 14148
+            },
+            {
+              "name": "Pashio BM GX2",
+              "id": 14149
+            }
+          ]
+        },
+        "waist": {
+          "male": {
+            "name": "Dibble ZP Coil",
+            "id": 12663
+          },
+          "female": {
+            "name": "Dibble ZP Coil",
+            "id": 12663
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Bita BM GX4",
+              "id": 15832
+            },
+            {
+              "name": "Extreme Ravi GN GX2",
+              "id": 15076
+            },
+            {
+              "name": "Extreme Ravi BM GX2",
+              "id": 15071
+            }
+          ]
+        },
+        "legs": {
+          "male": {
+            "name": "Ryoso Legs ZP",
+            "id": 13378
+          },
+          "female": {
+            "name": "Ryoso Legs ZP",
+            "id": 13378
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Bita BM GX3",
+              "id": 15831
+            },
+            {
+              "name": "Bonne BM GX5",
+              "id": 14933
+            },
+            {
+              "name": "Bonne BM GX5",
+              "id": 14933
+            }
+          ]
+        }
+      },
+      "cuffs": [
+        {
+          "name": "S. Assault Up PZ5",
+          "id": 15640
+        },
+        {
+          "name": "LS・Strong Attack",
+          "id": 16192
+        }
+      ]
+    },
+    "CS_LS_RULING_GUANZO": {
+      "weapon": {
+        "name": "Apophis Katana \"Shine\"",
+        "id": 16526
+      },
+      "sigils": [
+        "Z Elem",
+        "LS Up + Elem",
+        "All Elem"
+      ],
+      "weapon_decorations": [],
+      "pieces": {
+        "head": {
+          "male": {
+            "name": "Kamara ZP Helm",
+            "id": 12359
+          },
+          "female": {
+            "name": "Kamara ZP Helm",
+            "id": 12359
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ Blue",
+              "id": 13655
+            }
+          ]
+        },
+        "chest": {
+          "male": {
+            "name": "Alicia ZP Suit",
+            "id": 12552
+          },
+          "female": {
+            "name": "Alicia ZP Suit",
+            "id": 12552
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Raviente BM GX4",
+              "id": 12727
+            },
+            {
+              "name": "Demonclad BM GX4",
+              "id": 13996
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            }
+          ]
+        },
+        "arms": {
+          "male": {
+            "name": "Colour Axe ZP Arms",
+            "id": 11239
+          },
+          "female": {
+            "name": "Colour Axe ZP Arms",
+            "id": 11239
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            },
+            {
+              "name": "Berserk Ravi BM GX5",
+              "id": 12748
+            }
+          ]
+        },
+        "waist": {
+          "male": {
+            "name": "Miriam ZP Coil",
+            "id": 12735
+          },
+          "female": {
+            "name": "Miriam ZP Coil",
+            "id": 12735
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Bita BM GX5",
+              "id": 15833
+            },
+            {
+              "name": "Bita GN GX2",
+              "id": 15835
+            },
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            }
+          ]
+        },
+        "legs": {
+          "male": {
+            "name": "Alisha ZP Feet",
+            "id": 13406
+          },
+          "female": {
+            "name": "Alisha ZP Feet",
+            "id": 13406
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            },
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            },
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            }
+          ]
+        }
+      },
+      "cuffs": [
+        {
+          "name": "S. Assault Up PZ4",
+          "id": 15639
+        },
+        {
+          "name": "LS・Strong Attack",
+          "id": 16192
+        }
+      ]
+    },
+    "CS_LS_HOWLING_ZIN": {
+      "weapon": {
+        "name": "Naga Frostslicer \"Shine\"",
+        "id": 16566
+      },
+      "sigils": [
+        "Z Elem",
+        "LS Up + Elem",
+        "All Elem"
+      ],
+      "weapon_decorations": [],
+      "pieces": {
+        "head": {
+          "male": {
+            "name": "Anbu ZP Cap",
+            "id": 14375
+          },
+          "female": {
+            "name": "Anbu ZP Cap",
+            "id": 14375
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "LS True・ Blue",
+              "id": 13655
+            },
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            }
+          ]
+        },
+        "chest": {
+          "male": {
+            "name": "Gems ZP Suit",
+            "id": 13340
+          },
+          "female": {
+            "name": "Gems ZP Suit",
+            "id": 13340
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Cariva BM GX3",
+              "id": 14919
+            },
+            {
+              "name": "Reiresu BM GX5",
+              "id": 13222
+            },
+            {
+              "name": "Reiresu BM GX2",
+              "id": 13219
+            }
+          ]
+        },
+        "arms": {
+          "male": {
+            "name": "Ricca ZP Arms",
+            "id": 13358
+          },
+          "female": {
+            "name": "Ricca ZP Arms",
+            "id": 13358
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Reiresu BM GX2",
+              "id": 13219
+            },
+            {
+              "name": "Elysium GN GX5",
+              "id": 16528
+            },
+            {
+              "name": "Violent Ravi BM GX3",
+              "id": 12736
+            }
+          ]
+        },
+        "waist": {
+          "male": {
+            "name": "Sword Hero ZP Coil",
+            "id": 11399
+          },
+          "female": {
+            "name": "Sword Hero ZP Coil",
+            "id": 11399
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Raviente GN GX2",
+              "id": 12730
+            },
+            {
+              "name": "Bita GN GX2",
+              "id": 15835
+            },
+            {
+              "name": "Bita GN GX2",
+              "id": 15835
+            }
+          ]
+        },
+        "legs": {
+          "male": {
+            "name": "Rabius ZP Feet",
+            "id": 12999
+          },
+          "female": {
+            "name": "Rabius ZP Feet",
+            "id": 12999
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Extreme Ravi GN GX4",
+              "id": 15078
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            }
+          ]
+        }
+      },
+      "cuffs": [
+        {
+          "name": "Skill Slots Up PZ51",
+          "id": 15617
+        },
+        {
+          "name": "LS・Strong Attack",
+          "id": 16192
+        }
+      ]
+    },
+    "CS_LS_BLINK_NARGA": {
+      "weapon": {
+        "name": "Naga Boltslicer \"Shine\"",
+        "id": 16568
+      },
+      "sigils": [
+        "Z Elem",
+        "LS Up + Elem",
+        "All Elem"
+      ],
+      "weapon_decorations": [],
+      "pieces": {
+        "head": {
+          "male": {
+            "name": "Anbu ZP Head",
+            "id": 14368
+          },
+          "female": {
+            "name": "Anbu ZP Head",
+            "id": 14368
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "LS True・ Blue",
+              "id": 13655
+            },
+            {
+              "name": "LS True・ Blue",
+              "id": 13655
+            },
+            {
+              "name": "LS True・ Blue",
+              "id": 13655
+            }
+          ]
+        },
+        "chest": {
+          "male": {
+            "name": "Gems ZP Suit",
+            "id": 13340
+          },
+          "female": {
+            "name": "Gems ZP Suit",
+            "id": 13340
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Reiresu BM GX2",
+              "id": 13219
+            },
+            {
+              "name": "Reiresu BM GX2",
+              "id": 13219
+            },
+            {
+              "name": "Reiresu BM GX2",
+              "id": 13219
+            }
+          ]
+        },
+        "arms": {
+          "male": {
+            "name": "Alisys ZP Arms",
+            "id": 13003
+          },
+          "female": {
+            "name": "Alisys ZP Arms",
+            "id": 13003
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Reiresu BM GX2",
+              "id": 13219
+            },
+            {
+              "name": "Violent Ravi BM GX3",
+              "id": 12736
+            },
+            {
+              "name": "Cariva BM GX3",
+              "id": 14919
+            }
+          ]
+        },
+        "waist": {
+          "male": {
+            "name": "Wing ZP Faulds",
+            "id": 12284
+          },
+          "female": {
+            "name": "Wing ZP Faulds",
+            "id": 12284
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Reiresu BM GX5",
+              "id": 13222
+            },
+            {
+              "name": "Bita GN GX2",
+              "id": 15835
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            }
+          ]
+        },
+        "legs": {
+          "male": {
+            "name": "Alisys ZP Feet",
+            "id": 13027
+          },
+          "female": {
+            "name": "Alisys ZP Feet",
+            "id": 13027
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            },
+            {
+              "name": "Extreme Ravi GN GX2",
+              "id": 15076
+            },
+            {
+              "name": "Extreme Ravi GN GX2",
+              "id": 15076
+            }
+          ]
+        }
+      },
+      "cuffs": [
+        {
+          "name": "Ceaseless Up PZ2",
+          "id": 15920
+        },
+        {
+          "name": "LS・Strong Attack",
+          "id": 16192
+        }
+      ]
+    },
+    "CS_LS_SPARK_ZERU": {
+      "weapon": {
+        "name": "Apophis Katana \"Shine\"",
+        "id": 16526
+      },
+      "sigils": [
+        "Z Elem",
+        "LS Up + Elem",
+        "All Elem"
+      ],
+      "weapon_decorations": [],
+      "pieces": {
+        "head": {
+          "male": {
+            "name": "Alisys ZP Head",
+            "id": 14131
+          },
+          "female": {
+            "name": "Alisys ZP Head",
+            "id": 14131
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            }
+          ]
+        },
+        "chest": {
+          "male": {
+            "name": "Twelve Paladins' Armor ZP・Body",
+            "id": 11919
+          },
+          "female": {
+            "name": "Rebellion Armour ZP・Body",
+            "id": 11961
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Elysium BM GX4",
+              "id": 16522
+            },
+            {
+              "name": "Elysium BM GX4",
+              "id": 16522
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            }
+          ]
+        },
+        "arms": {
+          "male": {
+            "name": "Stygian G Arms",
+            "id": 9963
+          },
+          "female": {
+            "name": "Stygian G Arms",
+            "id": 9963
+          },
+          "level": 7,
+          "decorations": [
+            {
+              "name": "Extreme Ravi BM GX2",
+              "id": 15071
+            },
+            {
+              "name": "Extreme Ravi BM GX1",
+              "id": 15070
+            },
+            {
+              "name": "Extreme Ravi BM GX1",
+              "id": 15070
+            }
+          ]
+        },
+        "waist": {
+          "male": {
+            "name": "Dibble ZP Coil",
+            "id": 12663
+          },
+          "female": {
+            "name": "Dibble ZP Coil",
+            "id": 12663
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Extreme Ravi BM GX1",
+              "id": 15070
+            },
+            {
+              "name": "Bita BM GX3",
+              "id": 15831
+            },
+            {
+              "name": "Bita BM GX3",
+              "id": 15831
+            }
+          ]
+        },
+        "legs": {
+          "male": {
+            "name": "Spring Sword ZP Feet",
+            "id": 11221
+          },
+          "female": {
+            "name": "Spring Sword ZP Feet",
+            "id": 11221
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Fonce BM GX2",
+              "id": 14770
+            },
+            {
+              "name": "Zindol BM GX5",
+              "id": 15247
+            },
+            {
+              "name": "Zindol BM GX5",
+              "id": 15247
+            }
+          ]
+        }
+      },
+      "cuffs": [
+        {
+          "name": "LS・Obscurity",
+          "id": 16195
+        },
+        {
+          "name": "Rush Up PZ2",
+          "id": 15673
+        }
+      ]
+    },
+    "CS_LS_STARVING_JHO": {
+      "weapon": {
+        "name": "Apophis Katana \"Clear\"",
+        "id": 16528
+      },
+      "sigils": [
+        "LS Up + Atk",
+        "All Atk",
+        "All Atk"
+      ],
+      "weapon_decorations": [],
+      "pieces": {
+        "head": {
+          "male": {
+            "name": "Piercing Light ZP Helm",
+            "id": 12166
+          },
+          "female": {
+            "name": "Piercing Light ZP Helm",
+            "id": 12166
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "LS True・ White",
+              "id": 13652
+            },
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ Blue",
+              "id": 13655
+            }
+          ]
+        },
+        "chest": {
+          "male": {
+            "name": "Riot Hammer ZP Suit",
+            "id": 11214
+          },
+          "female": {
+            "name": "Riot Hammer ZP Suit",
+            "id": 11214
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Reiresu BM GX5",
+              "id": 13222
+            },
+            {
+              "name": "Reiresu BM GX5",
+              "id": 13222
+            },
+            {
+              "name": "Reiresu BM GX5",
+              "id": 13222
+            }
+          ]
+        },
+        "arms": {
+          "male": {
+            "name": "Gems ZP Arms",
+            "id": 13330
+          },
+          "female": {
+            "name": "Gems ZP Arms",
+            "id": 13330
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Cassius BM GX3",
+              "id": 15082
+            },
+            {
+              "name": "Raviente BM GX4",
+              "id": 12727
+            },
+            {
+              "name": "Cassius BM GX3",
+              "id": 15082
+            }
+          ]
+        },
+        "waist": {
+          "male": {
+            "name": "Dibble ZP Coil",
+            "id": 12663
+          },
+          "female": {
+            "name": "Dibble ZP Coil",
+            "id": 12663
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Raviente BM GX4",
+              "id": 12727
+            },
+            {
+              "name": "Extreme Ravi GN GX2",
+              "id": 15076
+            },
+            {
+              "name": "Extreme Ravi GN GX2",
+              "id": 15076
+            }
+          ]
+        },
+        "legs": {
+          "male": {
+            "name": "Chiarim ZP Feet",
+            "id": 10675
+          },
+          "female": {
+            "name": "Chiarim ZP Feet",
+            "id": 10675
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Cariva BM GX5",
+              "id": 14921
+            },
+            {
+              "name": "Berserk Ravi BM GX5",
+              "id": 12748
+            },
+            {
+              "name": "Kinioru BM GX1",
+              "id": 9974
+            }
+          ]
+        }
+      },
+      "cuffs": [
+        {
+          "name": "LS・Strong Attack",
+          "id": 16192
+        },
+        {
+          "name": "Reflect Up PZ4",
+          "id": 15694
+        }
+      ]
+    },
+    "CS_LS_MUSOU_ELZ": {
+      "weapon": {
+        "name": "Naga Frostslicer \"Shine\"",
+        "id": 16566
+      },
+      "sigils": [
+        "Z Elem",
+        "LS Up + Elem",
+        "All Elem"
+      ],
+      "weapon_decorations": [],
+      "pieces": {
+        "head": {
+          "male": {
+            "name": "Anbu ZP Head",
+            "id": 14368
+          },
+          "female": {
+            "name": "Anbu ZP Head",
+            "id": 14368
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "LS True・ White",
+              "id": 13652
+            },
+            {
+              "name": "LS True・ White",
+              "id": 13652
+            },
+            {
+              "name": "LS True・ White",
+              "id": 13652
+            }
+          ]
+        },
+        "chest": {
+          "male": {
+            "name": "Gems ZP Suit",
+            "id": 13340
+          },
+          "female": {
+            "name": "Gems ZP Suit",
+            "id": 13340
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Raviente BM GX4",
+              "id": 12727
+            },
+            {
+              "name": "Kinioru BM GX5",
+              "id": 9978
+            },
+            {
+              "name": "Bita GN GX2",
+              "id": 15835
+            }
+          ]
+        },
+        "arms": {
+          "male": {
+            "name": "Lenigan ZP Arms",
+            "id": 12493
+          },
+          "female": {
+            "name": "Lenigan ZP Arms",
+            "id": 12493
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Bita GN GX2",
+              "id": 15835
+            },
+            {
+              "name": "Wht Fatalis GN GX5",
+              "id": 14463
+            },
+            {
+              "name": "Reiresu BM GX2",
+              "id": 13219
+            }
+          ]
+        },
+        "waist": {
+          "male": {
+            "name": "Song Horn ZP Coil",
+            "id": 11434
+          },
+          "female": {
+            "name": "Song Horn ZP Coil",
+            "id": 11434
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Zindol BM GX4",
+              "id": 15246
+            },
+            {
+              "name": "Violent Ravi BM GX3",
+              "id": 12736
+            },
+            {
+              "name": "Raviente GN GX2",
+              "id": 12730
+            }
+          ]
+        },
+        "legs": {
+          "male": {
+            "name": "Alisys ZP Feet",
+            "id": 13027
+          },
+          "female": {
+            "name": "Alisys ZP Feet",
+            "id": 13027
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Extreme Ravi GN GX2",
+              "id": 15076
+            },
+            {
+              "name": "Extreme Ravi GN GX2",
+              "id": 15076
+            },
+            {
+              "name": "Zindol BM GX5",
+              "id": 15247
+            }
+          ]
+        }
+      },
+      "cuffs": [
+        {
+          "name": "LS・Obscurity",
+          "id": 16195
+        },
+        {
+          "name": "Ceaseless Up PZ2",
+          "id": 15920
+        }
+      ]
+    },
+    "CS_LS_ARROGANT_DURE": {
+      "weapon": {
+        "name": "Apophis Katana \"Glory\"",
+        "id": 16527
+      },
+      "sigils": [
+        "Upswing",
+        "LS Up + Atk",
+        "All Atk"
+      ],
+      "weapon_decorations": [],
+      "pieces": {
+        "head": {
+          "male": {
+            "name": "Piercing Light ZP Helm",
+            "id": 12166
+          },
+          "female": {
+            "name": "Piercing Light ZP Helm",
+            "id": 12166
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "LS True・ White",
+              "id": 13652
+            },
+            {
+              "name": "LS True・ White",
+              "id": 13652
+            },
+            {
+              "name": "LS True・ White",
+              "id": 13652
+            }
+          ]
+        },
+        "chest": {
+          "male": {
+            "name": "Riot Hammer ZP Suit",
+            "id": 11214
+          },
+          "female": {
+            "name": "Riot Hammer ZP Suit",
+            "id": 11214
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Extreme Ravi GN GX2",
+              "id": 15076
+            },
+            {
+              "name": "Extreme Ravi GN GX2",
+              "id": 15076
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            }
+          ]
+        },
+        "arms": {
+          "male": {
+            "name": "Chiarim ZP Arms",
+            "id": 10651
+          },
+          "female": {
+            "name": "Chiarim ZP Arms",
+            "id": 10651
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Extreme Ravi BM GX2",
+              "id": 15071
+            },
+            {
+              "name": "Extreme Ravi BM GX2",
+              "id": 15071
+            },
+            {
+              "name": "Pashio BM GX2",
+              "id": 14149
+            }
+          ]
+        },
+        "waist": {
+          "male": {
+            "name": "Keravuno ZP Coil",
+            "id": 11295
+          },
+          "female": {
+            "name": "Keravuno ZP Coil",
+            "id": 11295
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Bita BM GX4",
+              "id": 15832
+            },
+            {
+              "name": "Bita BM GX3",
+              "id": 15831
+            },
+            {
+              "name": "Bita BM GX3",
+              "id": 15831
+            }
+          ]
+        },
+        "legs": {
+          "male": {
+            "name": "Chiarim ZP Feet",
+            "id": 10675
+          },
+          "female": {
+            "name": "Chiarim ZP Feet",
+            "id": 10675
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Elysium BM GX5",
+              "id": 16523
+            },
+            {
+              "name": "Zindol GN GX2",
+              "id": 15249
+            },
+            {
+              "name": "Zindol GN GX2",
+              "id": 15249
+            }
+          ]
+        }
+      },
+      "cuffs": [
+        {
+          "name": "Skill Slots Up PZ37",
+          "id": 15603
+        },
+        {
+          "name": "LS・Ceaseless",
+          "id": 16196
+        }
+      ]
+    },
+    "CS_LS_UPPER_DISU": {
+      "weapon": {
+        "name": "Repel Aquaslash \"Shine\"",
+        "id": 16610
+      },
+      "sigils": [
+        "Z Elem",
+        "LS Up + Elem",
+        "All Elem"
+      ],
+      "weapon_decorations": [],
+      "pieces": {
+        "head": {
+          "male": {
+            "name": "Alisys ZP Head",
+            "id": 14131
+          },
+          "female": {
+            "name": "Alisys ZP Head",
+            "id": 14131
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "LS True・ Blue",
+              "id": 13655
+            },
+            {
+              "name": "LS True・ White",
+              "id": 13652
+            },
+            {
+              "name": "LS True・ White",
+              "id": 13652
+            }
+          ]
+        },
+        "chest": {
+          "male": {
+            "name": "Alicia ZP Suit",
+            "id": 12552
+          },
+          "female": {
+            "name": "Alicia ZP Suit",
+            "id": 12552
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Koreputo BM GX4",
+              "id": 15842
+            },
+            {
+              "name": "Koreputo BM GX4",
+              "id": 15842
+            },
+            {
+              "name": "Koreputo BM GX4",
+              "id": 15842
+            }
+          ]
+        },
+        "arms": {
+          "male": {
+            "name": "Tempest GX [袂]",
+            "id": 11639
+          },
+          "female": {
+            "name": "Tempest GX [袂]",
+            "id": 11639
+          },
+          "level": 7,
+          "decorations": [
+            {
+              "name": "Rapin BM GX5",
+              "id": 15853
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            }
+          ]
+        },
+        "waist": {
+          "male": {
+            "name": "Dibble ZP Coil",
+            "id": 12663
+          },
+          "female": {
+            "name": "Dibble ZP Coil",
+            "id": 12663
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Extreme Ravi BM GX2",
+              "id": 15071
+            },
+            {
+              "name": "Berserk Ravi BM GX5",
+              "id": 12748
+            },
+            {
+              "name": "Berserk Ravi BM GX5",
+              "id": 12748
+            }
+          ]
+        },
+        "legs": {
+          "male": {
+            "name": "Alisha ZP Feet",
+            "id": 13406
+          },
+          "female": {
+            "name": "Alisha ZP Feet",
+            "id": 13406
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Elysium BM GX4",
+              "id": 16522
+            },
+            {
+              "name": "Elysium BM GX4",
+              "id": 16522
+            },
+            {
+              "name": "Elysium GN GX1",
+              "id": 16524
+            }
+          ]
+        }
+      },
+      "cuffs": [
+        {
+          "name": "Ceaseless Up PZ1",
+          "id": 15919
+        },
+        {
+          "name": "LS・Obscurity",
+          "id": 16195
+        }
+      ]
+    },
+    "CS_LS_MUSOU_LEGION": {
+      "weapon": {
+        "name": "Naga Frostslicer \"Shine\"",
+        "id": 16566
+      },
+      "sigils": [
+        "Z Elem",
+        "LS Up + Elem",
+        "All Elem"
+      ],
+      "weapon_decorations": [],
+      "pieces": {
+        "head": {
+          "male": {
+            "name": "Kamara ZP Helm",
+            "id": 12359
+          },
+          "female": {
+            "name": "Kamara ZP Helm",
+            "id": 12359
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ Black",
+              "id": 13654
+            },
+            {
+              "name": "LS True・ Blue",
+              "id": 13655
+            }
+          ]
+        },
+        "chest": {
+          "male": {
+            "name": "Alicia ZP Suit",
+            "id": 12552
+          },
+          "female": {
+            "name": "Alicia ZP Suit",
+            "id": 12552
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Raviente BM GX4",
+              "id": 12727
+            },
+            {
+              "name": "Demonclad BM GX4",
+              "id": 13996
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            }
+          ]
+        },
+        "arms": {
+          "male": {
+            "name": "Colour Axe ZP Arms",
+            "id": 11239
+          },
+          "female": {
+            "name": "Colour Axe ZP Arms",
+            "id": 11239
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            },
+            {
+              "name": "Extreme Ravi GN GX1",
+              "id": 15075
+            },
+            {
+              "name": "Berserk Ravi BM GX5",
+              "id": 12748
+            }
+          ]
+        },
+        "waist": {
+          "male": {
+            "name": "Miriam ZP Coil",
+            "id": 12735
+          },
+          "female": {
+            "name": "Miriam ZP Coil",
+            "id": 12735
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Bita BM GX5",
+              "id": 15833
+            },
+            {
+              "name": "Bita GN GX2",
+              "id": 15835
+            },
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            }
+          ]
+        },
+        "legs": {
+          "male": {
+            "name": "Alisha ZP Feet",
+            "id": 13406
+          },
+          "female": {
+            "name": "Alisha ZP Feet",
+            "id": 13406
+          },
+          "level": 1,
+          "decorations": [
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            },
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            },
+            {
+              "name": "Fonce GN GX2",
+              "id": 14775
+            }
+          ]
+        }
+      },
+      "cuffs": [
+        {
+          "name": "S. Assault Up PZ4",
+          "id": 15639
+        },
+        {
+          "name": "LS・Strong Attack",
+          "id": 16192
+        }
+      ]
+    }
+  },
+  "quests": [
+    {
+      "name": "Thirsty Pariapuria",
+      "monster": "Pariapuria",
+      "quest_ids": [
+        55532
+      ],
+      "armor_set": "CS_LS_THIRSTY_PARIA",
+      "sr_skills": [
+        {
+          "name": "Affinity",
+          "id": 10
+        },
+        {
+          "name": "Def",
+          "id": 1
+        }
+      ],
+      "caravan_skills": [
+        {
+          "name": "Perfect Defense (Lg)",
+          "id": 89
+        },
+        {
+          "name": "Weapon Art (Lg)",
+          "id": 100
+        }
+      ],
+      "guild_food": {
+        "name": "Incitement",
+        "id": 471
+      },
+      "diva_song": true,
+      "diva_skill": {
+        "name": "Lone Wolf",
+        "id": 9
+      },
+      "guild_poogie": {
+        "name": "Poogie Taijutsu",
+        "id": 3
+      },
+      "poogie_item": {
+        "name": "Mega-Potion",
+        "id": 8
+      }
+    },
+    {
+      "name": "Shifting Mi Ru",
+      "monster": "Mi Ru",
+      "quest_ids": [
+        55920,
+        55531
+      ],
+      "armor_set": "CS_LS_SHIFTING_MIRU",
+      "sr_skills": [
+        {
+          "name": "Affinity",
+          "id": 10
+        },
+        {
+          "name": "Def",
+          "id": 1
+        }
+      ],
+      "caravan_skills": [
+        {
+          "name": "Perfect Defense (Lg)",
+          "id": 89
+        },
+        {
+          "name": "Weapon Art (Lg)",
+          "id": 100
+        }
+      ],
+      "guild_food": {
+        "name": "Incitement",
+        "id": 471
+      },
+      "diva_song": true,
+      "diva_skill": {
+        "name": "Lone Wolf",
+        "id": 9
+      },
+      "guild_poogie": {
+        "name": "Poogie Taijutsu",
+        "id": 3
+      },
+      "poogie_item": {
+        "name": "Mega-Potion",
+        "id": 8
+      }
+    },
+    {
+      "name": "Bombardier Bogabadoromu",
+      "monster": "Bogabadoromu",
+      "quest_ids": [
+        55949
+      ],
+      "armor_set": "CS_LS_MUSOU_BOGA",
+      "sr_skills": [
+        {
+          "name": "Affinity",
+          "id": 10
+        },
+        {
+          "name": "Def",
+          "id": 1
+        }
+      ],
+      "caravan_skills": [
+        {
+          "name": "Perfect Defense (Lg)",
+          "id": 89
+        },
+        {
+          "name": "Weapon Art (Lg)",
+          "id": 100
+        }
+      ],
+      "guild_food": {
+        "name": "Incitement",
+        "id": 471
+      },
+      "diva_song": true,
+      "diva_skill": {
+        "name": "Lone Wolf",
+        "id": 9
+      },
+      "guild_poogie": {
+        "name": "Poogie Taijutsu",
+        "id": 3
+      },
+      "poogie_item": {
+        "name": "Mega-Potion",
+        "id": 8
+      }
+    },
+    {
+      "name": "Upper Shiten Unknown",
+      "monster": "Unknown",
+      "quest_ids": [
+        23605
+      ],
+      "armor_set": "CS_LS_UPPER_UNKNOWN",
+      "sr_skills": [
+        {
+          "name": "Affinity",
+          "id": 10
+        },
+        {
+          "name": "Def",
+          "id": 1
+        }
+      ],
+      "caravan_skills": [
+        {
+          "name": "Perfect Defense (Lg)",
+          "id": 89
+        },
+        {
+          "name": "Weapon Art (Lg)",
+          "id": 100
+        }
+      ],
+      "guild_food": {
+        "name": "Incitement",
+        "id": 471
+      },
+      "diva_song": true,
+      "diva_skill": {
+        "name": "Lone Wolf",
+        "id": 9
+      },
+      "guild_poogie": {
+        "name": "Poogie Taijutsu",
+        "id": 3
+      },
+      "poogie_item": {
+        "name": "Mega-Potion",
+        "id": 8
+      }
+    },
+    {
+      "name": "Ruling Guanzorumu",
+      "monster": "Guanzorumu",
+      "quest_ids": [
+        56126
+      ],
+      "armor_set": "CS_LS_RULING_GUANZO",
+      "sr_skills": [
+        {
+          "name": "Affinity",
+          "id": 10
+        },
+        {
+          "name": "Def",
+          "id": 1
+        }
+      ],
+      "caravan_skills": [
+        {
+          "name": "Perfect Defense (Lg)",
+          "id": 89
+        },
+        {
+          "name": "Weapon Art (Lg)",
+          "id": 100
+        }
+      ],
+      "guild_food": {
+        "name": "Incitement",
+        "id": 471
+      },
+      "diva_song": true,
+      "diva_skill": {
+        "name": "Lone Wolf",
+        "id": 9
+      },
+      "guild_poogie": {
+        "name": "Poogie Taijutsu",
+        "id": 3
+      },
+      "poogie_item": {
+        "name": "Mega-Potion",
+        "id": 8
+      }
+    },
+    {
+      "name": "Howling Zinogre",
+      "monster": "Zinogre",
+      "quest_ids": [
+        55535,
+        55919
+      ],
+      "armor_set": "CS_LS_HOWLING_ZIN",
+      "sr_skills": [
+        {
+          "name": "Affinity",
+          "id": 10
+        },
+        {
+          "name": "Def",
+          "id": 1
+        }
+      ],
+      "caravan_skills": [
+        {
+          "name": "Perfect Defense (Lg)",
+          "id": 89
+        },
+        {
+          "name": "Weapon Art (Lg)",
+          "id": 100
+        }
+      ],
+      "guild_food": {
+        "name": "Incitement",
+        "id": 471
+      },
+      "diva_song": true,
+      "diva_skill": {
+        "name": "Lone Wolf",
+        "id": 9
+      },
+      "guild_poogie": {
+        "name": "Poogie Taijutsu",
+        "id": 3
+      },
+      "poogie_item": {
+        "name": "Mega-Potion",
+        "id": 8
+      }
+    },
+    {
+      "name": "Blinking Nargacuga",
+      "monster": "Nargacuga",
+      "quest_ids": [
+        55922,
+        55534
+      ],
+      "armor_set": "CS_LS_BLINK_NARGA",
+      "sr_skills": [
+        {
+          "name": "Affinity",
+          "id": 10
+        },
+        {
+          "name": "Def",
+          "id": 1
+        }
+      ],
+      "caravan_skills": [
+        {
+          "name": "Perfect Defense (Lg)",
+          "id": 89
+        },
+        {
+          "name": "Weapon Art (Lg)",
+          "id": 100
+        }
+      ],
+      "guild_food": {
+        "name": "Incitement",
+        "id": 471
+      },
+      "diva_song": true,
+      "diva_skill": {
+        "name": "Lone Wolf",
+        "id": 9
+      },
+      "guild_poogie": {
+        "name": "Poogie Taijutsu",
+        "id": 3
+      },
+      "poogie_item": {
+        "name": "Mega-Potion",
+        "id": 8
+      }
+    },
+    {
+      "name": "Sparkling Zerureusu",
+      "monster": "Zerureusu",
+      "quest_ids": [
+        55951
+      ],
+      "armor_set": "CS_LS_SPARK_ZERU",
+      "sr_skills": [
+        {
+          "name": "Affinity",
+          "id": 10
+        },
+        {
+          "name": "Def",
+          "id": 1
+        }
+      ],
+      "caravan_skills": [
+        {
+          "name": "Perfect Defense (Lg)",
+          "id": 89
+        },
+        {
+          "name": "Weapon Art (Lg)",
+          "id": 100
+        }
+      ],
+      "guild_food": {
+        "name": "Incitement",
+        "id": 471
+      },
+      "diva_song": true,
+      "diva_skill": {
+        "name": "Lone Wolf",
+        "id": 9
+      },
+      "guild_poogie": {
+        "name": "Poogie Taijutsu",
+        "id": 3
+      },
+      "poogie_item": {
+        "name": "Mega-Potion",
+        "id": 8
+      }
+    },
+    {
+      "name": "Starving Deviljho",
+      "monster": "Deviljho",
+      "quest_ids": [
+        55917,
+        55530
+      ],
+      "armor_set": "CS_LS_STARVING_JHO",
+      "sr_skills": [
+        {
+          "name": "Drag Res",
+          "id": 6
+        },
+        {
+          "name": "Def",
+          "id": 1
+        }
+      ],
+      "caravan_skills": [
+        {
+          "name": "Perfect Defense (Lg)",
+          "id": 89
+        },
+        {
+          "name": "Weapon Art (Lg)",
+          "id": 100
+        }
+      ],
+      "guild_food": {
+        "name": "Goddess Embrace",
+        "id": 89
+      },
+      "diva_song": true,
+      "diva_skill": {
+        "name": "S. Immunity (Myriad)",
+        "id": 6
+      },
+      "guild_poogie": {
+        "name": "Poogie Taijutsu",
+        "id": 3
+      },
+      "poogie_item": {
+        "name": "Mega-Potion",
+        "id": 8
+      }
+    },
+    {
+      "name": "Burning Freezing Elzelion",
+      "monster": "Elzelion",
+      "quest_ids": [
+        55936,
+        55714
+      ],
+      "armor_set": "CS_LS_MUSOU_ELZ",
+      "sr_skills": [
+        {
+          "name": "All Res",
+          "id": 7
+        },
+        {
+          "name": "Fire Res",
+          "id": 2
+        }
+      ],
+      "caravan_skills": [
+        {
+          "name": "Perfect Defense (Lg)",
+          "id": 89
+        },
+        {
+          "name": "Weapon Art (Lg)",
+          "id": 100
+        }
+      ],
+      "guild_food": {
+        "name": "Incitement",
+        "id": 471
+      },
+      "diva_song": true,
+      "diva_skill": {
+        "name": "Lone Wolf",
+        "id": 9
+      },
+      "guild_poogie": {
+        "name": "Poogie Taijutsu",
+        "id": 3
+      },
+      "poogie_item": {
+        "name": "Mega-Potion",
+        "id": 8
+      }
+    },
+    {
+      "name": "Arrogant Duremudira",
+      "monster": "Duremudira",
+      "quest_ids": [
+        23649
+      ],
+      "armor_set": "CS_LS_ARROGANT_DURE",
+      "sr_skills": [
+        {
+          "name": "Affinity",
+          "id": 10
+        },
+        {
+          "name": "Def",
+          "id": 1
+        }
+      ],
+      "caravan_skills": [
+        {
+          "name": "Perfect Defense (Lg)",
+          "id": 89
+        },
+        {
+          "name": "Weapon Art (Lg)",
+          "id": 100
+        }
+      ],
+      "guild_food": {
+        "name": "Encourage +2",
+        "id": 517
+      },
+      "diva_song": true,
+      "diva_skill": null,
+      "guild_poogie": {
+        "name": "Poogie Taijutsu",
+        "id": 3
+      },
+      "poogie_item": {
+        "name": "Mega-Potion",
+        "id": 8
+      }
+    },
+    {
+      "name": "Upper Shiten Disufiroa",
+      "monster": "Disufiroa",
+      "quest_ids": [
+        23603
+      ],
+      "armor_set": "CS_LS_UPPER_DISU",
+      "sr_skills": [
+        {
+          "name": "Affinity",
+          "id": 10
+        },
+        {
+          "name": "Def",
+          "id": 1
+        }
+      ],
+      "caravan_skills": [
+        {
+          "name": "Perfect Defense (Lg)",
+          "id": 89
+        },
+        {
+          "name": "Weapon Art (Lg)",
+          "id": 100
+        }
+      ],
+      "guild_food": {
+        "name": "Incitement",
+        "id": 471
+      },
+      "diva_song": true,
+      "diva_skill": {
+        "name": "Vampirism+2",
+        "id": 10
+      },
+      "guild_poogie": {
+        "name": "Poogie Taijutsu",
+        "id": 3
+      },
+      "poogie_item": {
+        "name": "Mega-Potion",
+        "id": 8
+      }
+    },
+    {
+      "name": "Musou Legion",
+      "monster": "Legion",
+      "quest_ids": [
+        65009
+      ],
+      "armor_set": "CS_LS_MUSOU_LEGION",
+      "sr_skills": [
+        {
+          "name": "All Res",
+          "id": 7
+        },
+        {
+          "name": "Fire Res",
+          "id": 2
+        }
+      ],
+      "caravan_skills": [
+        {
+          "name": "Perfect Defense (Lg)",
+          "id": 89
+        },
+        {
+          "name": "Weapon Art (Lg)",
+          "id": 100
+        }
+      ],
+      "guild_food": {
+        "name": "Incitement",
+        "id": 471
+      },
+      "diva_song": true,
+      "diva_skill": {
+        "name": "Encourage+2",
+        "id": 27
+      },
+      "guild_poogie": {
+        "name": "Poogie Taijutsu",
+        "id": 3
+      },
+      "poogie_item": {
+        "name": "Mega-Potion",
+        "id": 8
+      }
+    }
+  ]
+}
