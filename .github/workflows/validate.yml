@@ -1,10 +1,14 @@
-name: Validate preset
-on: [push, pull_request]
+name: Validate Speedrun Presets
+on: 
+  - push
+  - pull_request
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - run: python3 .github/scripts/validate.py "${{ github.event.pull_request.base.sha || github.event.before }}"
+      - name: Validate
+        run: python3 .github/scripts/validate.py "${{ github.event.pull_request.base.sha || github.event.before }}"
