@@ -48,6 +48,10 @@
     {
       "name": "sns.json",
       "version": 1
+    },
+    {
+      "name": "tonfa.json",
+      "version": 1
     }
   ]
 }
