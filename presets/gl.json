@@ -1,10 +1,12 @@
 {
   "format": 4,
-  "version": 1,
-  "updated": "2026-11-22",
-  "sha256": "a1c4fa8725937c8510f49735836b53697e4454149a22c89939f34156a1781da5",
+  "version": 2,
+  "updated": "2026-12-02",
+  "sha256": "c15b7b0090c415f133fe913617464e3d98b67466473d78ce05765a730de082a7",
   "weapon_type": "Gunlance",
-  "source": "https://docs.google.com/document/d/10CzSd4AVRFmKnJyM_zwOtA7LZ5Z2KnAruj-DkjdNodc/edit?tab=t.9h3qkkokxhr9",
+  "source": [
+    "https://docs.google.com/document/d/10CzSd4AVRFmKnJyM_zwOtA7LZ5Z2KnAruj-DkjdNodc/edit?tab=t.9h3qkkokxhr9"
+  ],
   "sigils": {
     "GL Up + Atk": [
       {

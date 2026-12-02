@@ -3,55 +3,59 @@
   "files": [
     {
       "name": "bow.json",
-      "version": 1
+      "version": 2
     },
     {
       "name": "ds.json",
-      "version": 2
+      "version": 3
     },
     {
       "name": "gl.json",
-      "version": 1
-    },
-    {
-      "name": "gs.json",
-      "version": 5
-    },
-    {
-      "name": "hammer.json",
-      "version": 6
-    },
-    {
-      "name": "hh.json",
-      "version": 1
-    },
-    {
-      "name": "lance.json",
-      "version": 4
-    },
-    {
-      "name": "lbg.json",
-      "version": 4
-    },
-    {
-      "name": "ls.json",
-      "version": 3
-    },
-    {
-      "name": "ms.json",
       "version": 2
     },
     {
-      "name": "saf.json",
+      "name": "gs.json",
+      "version": 6
+    },
+    {
+      "name": "hammer.json",
+      "version": 7
+    },
+    {
+      "name": "hbg.json",
+      "version": 1
+    },
+    {
+      "name": "hh.json",
+      "version": 2
+    },
+    {
+      "name": "lance.json",
+      "version": 5
+    },
+    {
+      "name": "lbg.json",
+      "version": 5
+    },
+    {
+      "name": "ls.json",
+      "version": 4
+    },
+    {
+      "name": "ms.json",
       "version": 3
     },
     {
+      "name": "saf.json",
+      "version": 4
+    },
+    {
       "name": "sns.json",
-      "version": 1
+      "version": 2
     },
     {
       "name": "tonfa.json",
-      "version": 1
+      "version": 2
     }
   ]
 }

@@ -1,10 +1,12 @@
 {
   "format": 3,
-  "version": 3,
-  "updated": "2026-11-22",
-  "sha256": "0079561281fd67eb8f6d998feae28c3b4eb57d9d683e7a1818aef38a8e39a2b3",
+  "version": 4,
+  "updated": "2026-12-02",
+  "sha256": "43c81ffbb1777fc0730fea3ab5f7e45d942bec30c74894153580a4f7c261ca1d",
   "weapon_type": "Switch Axe F",
-  "source": "https://docs.google.com/document/d/1rsyy3QSQlE19vzOMQXKoPhlP9Ep_W2k3l2Z_763Z2B4/edit?tab=t.rqiik8z8m8c6",
+  "source": [
+    "https://docs.google.com/document/d/1rsyy3QSQlE19vzOMQXKoPhlP9Ep_W2k3l2Z_763Z2B4/edit?tab=t.rqiik8z8m8c6"
+  ],
   "sigils": {
     "SAF Up + Atk": [
       {

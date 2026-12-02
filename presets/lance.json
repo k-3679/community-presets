@@ -1,10 +1,12 @@
 {
   "format": 4,
-  "version": 4,
-  "updated": "2026-11-29",
-  "sha256": "d83ce6b916b309cb7e84951804747df4282cdbf071078bd6034fc859ce035aa3",
+  "version": 5,
+  "updated": "2026-12-02",
+  "sha256": "ad4bcf7c1242ff7c6f696e3e563f7b0dce52c5ec5bfe741aa59a0acee066b776",
   "weapon_type": "Lance",
-  "source": "https://docs.google.com/document/d/1qgCHLTwvCZYRnoNJXgpDtH9NC0bd6ZvTHgUM2Yuakzg/edit?tab=t.y5kcqgh8g7g3",
+  "source": [
+    "https://docs.google.com/document/d/1qgCHLTwvCZYRnoNJXgpDtH9NC0bd6ZvTHgUM2Yuakzg/edit?tab=t.y5kcqgh8g7g3"
+  ],
   "sigils": {
     "Lance Up + Atk": [
       {

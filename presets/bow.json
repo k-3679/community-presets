@@ -1,10 +1,12 @@
 {
   "format": 3,
-  "version": 1,
-  "updated": "2026-11-28",
-  "sha256": "c1b87c871c34f35fcaf26f306a478686fd29c09f1c8ad240096ea28f9e92ba03",
+  "version": 2,
+  "updated": "2026-12-02",
+  "sha256": "ab2039f24662164c91101f28563bb69d709096a1b84e2156c9d488b4dfa2468a",
   "weapon_type": "Bow",
-  "source": "https://docs.google.com/document/d/1DcoKU7dNBZGxXDy9P7Nmfn3p8qDrEqTulEkNeyLIPNc/edit?tab=t.jy3pbrzffwb6",
+  "source": [
+    "https://docs.google.com/document/d/1DcoKU7dNBZGxXDy9P7Nmfn3p8qDrEqTulEkNeyLIPNc/edit?tab=t.jy3pbrzffwb6"
+  ],
   "sigils": {
     "Bow Up + Atk": [
       {

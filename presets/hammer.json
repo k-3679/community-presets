@@ -1,10 +1,12 @@
 {
   "format": 3,
-  "version": 6,
-  "updated": "2026-11-29",
-  "sha256": "bc95d9a64e571a6e319230347d9c338bcef1a4d70c490ea78626d182ca5419cf",
+  "version": 7,
+  "updated": "2026-12-02",
+  "sha256": "e093a96ede8c3644451548ce0796a701e92a17897783d87096364fa044a141b0",
   "weapon_type": "Hammer",
-  "source": "https://docs.google.com/document/d/18lh0kchiCyeIEqTzTUF0zvWUvnGNbSUv3kDt13euWVw/edit?tab=t.7kqdhrlm4yb9",
+  "source": [
+    "https://docs.google.com/document/d/18lh0kchiCyeIEqTzTUF0zvWUvnGNbSUv3kDt13euWVw/edit?tab=t.7kqdhrlm4yb9"
+  ],
   "sigils": {
     "Hammer Up + Atk": [
       {

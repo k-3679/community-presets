@@ -1,10 +1,12 @@
 {
   "format": 3,
-  "version": 1,
-  "updated": "2026-11-22",
-  "sha256": "57959e352c0df583be363610e5627df8eb372fe273874cfa22a941dc0db1a863",
+  "version": 2,
+  "updated": "2026-12-02",
+  "sha256": "6e7663a79c387000aad5b58cc4a9f34cf9b4e1a67ab3b74ecb098bbc07d5d49e",
   "weapon_type": "Sword and Shield",
-  "source": "https://sites.google.com/view/balu-sns-guide/speedrunning",
+  "source": [
+    "https://sites.google.com/view/balu-sns-guide/speedrunning"
+  ],
   "sigils": {
     "SnS Up + Beam + Elem": [
       {

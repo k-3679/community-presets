@@ -1,10 +1,12 @@
 {
   "format": 3,
-  "version": 2,
-  "updated": "2026-11-20",
-  "sha256": "e4aac6c95f941c44203262fbcda11081a3d6e6947bbe7350f9a6974fdecb3d7b",
+  "version": 3,
+  "updated": "2026-12-02",
+  "sha256": "2db895c9bd6702379f4cf9e1d9fccc4d2d97b43fafaa418527651922cda61033",
   "weapon_type": "Magnet Spike",
-  "source": "https://docs.google.com/document/d/1YgjdulwVwAuMaa2hcYFfRwa7W3XMfI3guTK3_BZNRpY/edit?tab=t.rk9qm8sjb1rv",
+  "source": [
+    "https://docs.google.com/document/d/1YgjdulwVwAuMaa2hcYFfRwa7W3XMfI3guTK3_BZNRpY/edit?tab=t.rk9qm8sjb1rv"
+  ],
   "sigils": {
     "MS Up + Atk": [
       {

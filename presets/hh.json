@@ -1,10 +1,12 @@
 {
   "format": 3,
-  "version": 1,
-  "updated": "2026-12-01",
-  "sha256": "cb863ea7a195d655055f0c16bc78a7ac34224be8fd98421736ed046ae07641bc",
+  "version": 2,
+  "updated": "2026-12-02",
+  "sha256": "149305ad84a118ae44de2e97cadf3550f48db09ef59058e5d16c1110005553af",
   "weapon_type": "Hunting Horn",
-  "source": "https://docs.google.com/spreadsheets/d/1MWHslkueiQUzXlx-vGSHq-TIArJCVdVRi72kbgb_YYI/edit?usp=sharing",
+  "source": [
+    "https://docs.google.com/spreadsheets/d/1MWHslkueiQUzXlx-vGSHq-TIArJCVdVRi72kbgb_YYI/edit?usp=sharing"
+  ],
   "sigils": {
     "HH Up + Atk": [
       {

@@ -1,10 +1,12 @@
 {
   "format": 3,
-  "version": 1,
-  "updated": "2026-12-01",
-  "sha256": "896af8b252b15cbf7cd5c0cd51d9d7bff2b1f9958b843b38866ddcbee6e3c18c",
+  "version": 2,
+  "updated": "2026-12-02",
+  "sha256": "639995b6de9501baa18e4dae032a59e14f917dc556c18bbb0a4d21388e216411",
   "weapon_type": "Tonfa",
-  "source": "https://docs.google.com/spreadsheets/d/1MWHslkueiQUzXlx-vGSHq-TIArJCVdVRi72kbgb_YYI/edit?usp=sharing",
+  "source": [
+    "https://docs.google.com/spreadsheets/d/1MWHslkueiQUzXlx-vGSHq-TIArJCVdVRi72kbgb_YYI/edit?usp=sharing"
+  ],
   "sigils": {
     "Tonfa Up + Atk + Boost": [
       {

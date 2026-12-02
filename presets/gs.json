@@ -1,10 +1,12 @@
 {
   "format": 3,
-  "version": 5,
-  "updated": "2026-11-22",
-  "sha256": "b3146258fe6178939e3ccc1961e9a75ffda8f000f29ca764a996ca07c18332cf",
+  "version": 6,
+  "updated": "2026-12-02",
+  "sha256": "607c2d67ebfb8fd5af27ef94badce3c14decf91af201a6e293a0a06e0955f3e7",
   "weapon_type": "Great Sword",
-  "source": "https://docs.google.com/document/d/1dzHYBdhtQrgwHh6pO69w7nqXzhrTyTMAKTmrrMIZHs0/edit?tab=t.o25fb8w4yemi",
+  "source": [
+    "https://docs.google.com/document/d/1dzHYBdhtQrgwHh6pO69w7nqXzhrTyTMAKTmrrMIZHs0/edit?tab=t.o25fb8w4yemi"
+  ],
   "sigils": {
     "GS Up + Atk": [
       {

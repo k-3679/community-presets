@@ -1,10 +1,12 @@
 {
   "format": 3,
-  "version": 3,
-  "updated": "2026-11-22",
-  "sha256": "7e2da45b064cf521a519686729cec33a11e2f9d852034fd96fcb5fbf80a2fecd",
+  "version": 4,
+  "updated": "2026-12-02",
+  "sha256": "d8ff552e4eb04ff291b8b349e7ed0c46552cfca7cb8a0c46dc3e85be70722803",
   "weapon_type": "Long Sword",
-  "source": "https://docs.google.com/document/d/1dcpWGKwxzpGHoji_WiSovm7l447UUQns4iuVcKXFdXQ/edit?tab=t.e5wk1ridwa42",
+  "source": [
+    "https://docs.google.com/document/d/1dcpWGKwxzpGHoji_WiSovm7l447UUQns4iuVcKXFdXQ/edit?tab=t.e5wk1ridwa42"
+  ],
   "sigils": {
     "LS Up + Atk": [
       {

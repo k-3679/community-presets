@@ -1,10 +1,12 @@
 {
   "format": 3,
-  "version": 2,
-  "updated": "2026-11-29",
-  "sha256": "ded94493d09a3b2cd24e19149a3c1bf36d577d4d7dd876dbc71f0fe54b042615",
+  "version": 3,
+  "updated": "2026-12-02",
+  "sha256": "a1f20d6509206bf707c2446a82aeb3b8d891ec0ece3dd4e344f26cfa67009616",
   "weapon_type": "Dual Swords",
-  "source": "https://docs.google.com/spreadsheets/d/1MWHslkueiQUzXlx-vGSHq-TIArJCVdVRi72kbgb_YYI/edit?usp=sharing",
+  "source": [
+    "https://docs.google.com/spreadsheets/d/1MWHslkueiQUzXlx-vGSHq-TIArJCVdVRi72kbgb_YYI/edit?usp=sharing"
+  ],
   "sigils": {
     "DS Up + Atk": [
       {
